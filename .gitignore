@@ -1,0 +1,109 @@
+# ---------------------------------------------------------------
+# Python virtual environments
+# ---------------------------------------------------------------
+menv/
+venv/
+venv311/
+venv312/
+.venv/
+env/
+ENV/
+*.egg-info/
+
+# ---------------------------------------------------------------
+# Python caches / build output
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+*.spec
+
+# Node (unused here, kept so a stray tool install is never committed)
+node_modules/
+
+# ---------------------------------------------------------------
+# Secrets and local configuration
+# ---------------------------------------------------------------
+.env
+.env.*
+!.env.example
+secrets.h
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials.json
+
+# ---------------------------------------------------------------
+# Model weights and datasets (large binaries, not redistributable here)
+# ---------------------------------------------------------------
+*.task
+*.tflite
+*.onnx
+*.pt
+*.pth
+*.h5
+*.pb
+*.bin
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.mp4
+*.avi
+*.mov
+*.mkv
+datasets/
+data/raw/
+recordings/
+
+# OpenVINO IR output (regenerate with convert_openvino_int8.py)
+ov_models/
+ov_models_int8/
+*.xml
+
+# ---------------------------------------------------------------
+# Runtime state written by the tracker at run time
+# ---------------------------------------------------------------
+learned_parameters_*.json
+search_policy.json
+motor_model.npz
+*.log
+
+# ---------------------------------------------------------------
+# Generated documents (rebuild from the Markdown sources in scripts/)
+# ---------------------------------------------------------------
+*.docx
+~$*
+
+# ---------------------------------------------------------------
+# Tooling / agent metadata — local to this machine
+# ---------------------------------------------------------------
+.agents/
+.freebuff/
+.cloud-attachments/
+.claude/
+CLAUDE.md
+AGENTS.md
+skills-lock.json
+
+# ---------------------------------------------------------------
+# Editor / OS noise
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini

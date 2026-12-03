@@ -1,0 +1,16 @@
+# ULTRON / BlazePose-based human-follower robot
+# Tested with Python 3.14.10 on Linux (x86-64, CPU-only).
+# Install with: python3 -m venv menv && source menv/bin/activate && pip install -r requirements.txt
+
+# --- Runtime: perception, tracking, control, HUD ---------------------------
+numpy==2.4.6
+opencv-python==5.0.0.93
+mediapipe==1.0.1            # PoseLandmarker / HandLandmarker Tasks API
+openvino==2026.4.1          # OpenVINO IR pose inference (openvino_pose_engine.py)
+nncf==3.4.0                 # INT8 post-training quantization (convert_openvino_int8.py)
+
+# --- Report, figures and slide-deck builders in scripts/ -------------------
+matplotlib==3.11.2          # make_wiring_figures.py
+pillow==12.3.0              # image sizing in build_report_docx.py
+python-docx>=1.1.0          # build_report_docx.py, revised_md_to_docx.py
+python-pptx>=0.6.23         # update_presentation.py
